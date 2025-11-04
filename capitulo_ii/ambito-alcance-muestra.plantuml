@@ -1,0 +1,17 @@
+@startmindmap
+* Ambito y Muestra
+** Ambito organizacional
+*** DNTIC MP
+*** DC central
+*** Micro-DCs
+** Alcance tecnologico
+*** K8s k0s/k0sctl
+*** CNI + LB + Ingress
+*** Storage + Backups
+*** Observabilidad + GitOps
+** Muestra
+*** Entornos: Lab
+*** Entornos: Piloto
+*** Entornos: Produccion
+*** Servicios criticos
+@endmindmap

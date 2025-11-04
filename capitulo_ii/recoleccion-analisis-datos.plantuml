@@ -1,0 +1,17 @@
+@startmindmap
+* Datos y Analisis
+** Fuentes
+*** Prometheus/Alertmanager
+*** Grafana
+*** Loki
+*** Velero
+*** Bitacoras
+** Instrumentos
+*** Fichas de prueba
+*** Checklists
+*** Matriz SLI/SLO
+** Analisis
+*** Baseline vs Post
+*** Consultas reproducibles
+*** Criterios de aceptacion
+@endmindmap

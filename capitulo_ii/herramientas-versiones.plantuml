@@ -1,0 +1,28 @@
+@startmindmap
+* Herramientas
+** Orquestacion
+*** k0s
+*** k0sctl
+** Red
+*** Cilium / Calico / Kube-router
+*** MetalLB
+*** Ingress-NGINX / Traefik
+** Certificados
+*** cert-manager
+** Almacenamiento
+*** Rook-Ceph (RBD/CephFS)
+** Backups
+*** Velero
+** Observabilidad
+*** Prometheus
+*** Grafana
+*** Alertmanager
+*** Loki / Tempo
+** GitOps
+*** Argo CD
+** Pruebas
+*** k6 / vegeta
+*** iperf3 / fio
+*** Sonobuoy (opt)
+*** kube-bench / kube-hunter / trivy
+@endmindmap

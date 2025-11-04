@@ -1,0 +1,11 @@
+@startmindmap
+* Entregables
+** Arquitectura referencia
+** Manifiestos YAML
+** Playbooks k0sctl
+** Dashboards JSON
+** Pipelines GitOps
+** Reportes de pruebas
+** Actas de cambios
+** Matriz SLI SLO
+@endmindmap

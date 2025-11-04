@@ -1,0 +1,15 @@
+@startmindmap
+* Validez y Etica
+** Validez interna
+*** Control de variables
+*** Repeticion de escenarios
+** Validez externa
+*** Transferibilidad
+** Confiabilidad
+*** Trazabilidad Git
+*** Automatizacion pruebas
+** Etica y seguridad
+*** Confidencialidad
+*** Minimizacion de datos
+*** Evidencias seguras
+@endmindmap

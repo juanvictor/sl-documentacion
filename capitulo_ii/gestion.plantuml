@@ -1,0 +1,23 @@
+@startmindmap
+* Gestion del Proyecto
+** Riesgos
+*** Kernel/CNI
+*** Rendimiento storage
+*** TLS/Ingress
+*** Backups
+** RACI
+*** OSI Lider
+*** Operaciones
+*** Redes
+*** Seguridad
+*** Desarrollo
+*** DBA
+*** Direccion
+** Cronograma
+*** Sem 1-2 Preparacion
+*** Sem 3-4 Desarrollo
+*** Sem 5-6 Pruebas Dev
+*** Sem 7-8 Stage
+*** Sem 9-10 Produccion
+*** Sem 11-12 Cierre
+@endmindmap

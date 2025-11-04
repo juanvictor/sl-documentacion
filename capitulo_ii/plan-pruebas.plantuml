@@ -1,0 +1,16 @@
+@startmindmap
+* Plan de Pruebas
+** Salud del cluster (P1)
+** Conectividad CNI (P2)
+** MetalLB (P3)
+** Ingress + TLS (P4)
+** Storage Rook-Ceph (P5)
+** Carga HTTP (P6)
+** Autoscaling HPA (P7)
+** Resiliencia Pods (P8)
+** Resiliencia Nodos (P9)
+** Backups Velero (P10)
+** Seguridad CIS (P11)
+** Superficie ataque (P12)
+** Conformance (P13 opt)
+@endmindmap

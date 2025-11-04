@@ -1,0 +1,22 @@
+@startmindmap
+* Protocolo de Implementacion
+** Fase 0 Preparacion
+*** Inventario y hardening
+*** Config k0sctl
+*** Plan de rollback
+** Fase 1 Laboratorio
+*** Cluster base
+*** Smoke tests
+*** Ajustes iniciales
+** Fase 2 Piloto
+*** Migracion servicios
+*** Pruebas y endurecimiento
+*** Ajuste alertas SLO
+** Fase 3 Produccion
+*** Canary / Blue-Green
+*** Verificacion post-cambio
+*** Actas de cierre
+** Cierre
+*** Evidencias
+*** Lecciones aprendidas
+@endmindmap

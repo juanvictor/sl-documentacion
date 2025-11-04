@@ -1,0 +1,22 @@
+@startmindmap
+* Variables SLI/SLO
+** Disponibilidad
+*** Uptime %
+*** MTTR
+** Rendimiento
+*** Latencia p95
+*** Throughput
+*** Error rate
+** Resiliencia
+*** Re-schedule pod
+*** Failover nodo
+** Seguridad
+*** CIS hallazgos
+*** kube-hunter
+** Continuidad
+*** RPO / RTO
+*** Restauracion exitosa
+** Capacidad / Costos
+*** CPU/Mem p95
+*** IO/Almacenamiento
+@endmindmap
